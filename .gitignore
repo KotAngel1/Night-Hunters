@@ -1,0 +1,19 @@
+# Godot 4
+.godot/
+*.translation
+export_credentials.cfg
+
+# Local builds and saves
+/build/
+/NightHunters_Windows_*/
+*.pck
+*.exe
+*.save
+*.save.bak
+
+# Local development
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
