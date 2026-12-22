@@ -1,0 +1,215 @@
+﻿NIGHT HUNTERS    /    СТЫЛОЕ ОЗЕРО    /    0.11
+Аудиофайлы и происхождение записей
+
+ЗАПИСИ ИЗ DOWNLOADS.ZIP
+
+Оригиналы включены в проект без обрезки и обработки. Звуковые данные
+в игровом пакете сохранены в исходном формате PCM 16 бит. Смена громкости,
+направление и расстояние управляются отдельно при воспроизведении.
+У этих четырёх записей в исходном архиве не было сведений о лицензии.
+Перед публичным выпуском следует уточнить условия у источника.
+
+звук при попадании по животному.wav    →    hit.wav
+SHA-256    428f79dd4ac7e9b2037d43695ad6391d49a646957b592fe5575dfab5324fdb93
+
+костёр.wav    →    flames.wav
+SHA-256    87bba86f68a72fdb853e2c75f29101c0898d1b7ee44ab2b863ac60e0e8d15496
+
+Стая волков.wav    →    howl0.wav
+SHA-256    eb907f1c257a375baa0aa070b987b2cc2b22974fc12fd365f5cd30eba9384674
+
+Шаги по снегу.wav    →    step0.wav
+SHA-256    965efe83bf1919ee5a8f6b5104273998987a7456b75acd8d470ce2a8e300f581
+
+МУЗЫКА
+
+«Свет за елями»    •    first_light.ogg    •    05:00
+Оригинальная тема для Night Hunters. Синтез клавишных, струнных и высоких
+обертонов. Партитура и программный синтез включены в исходный проект.
+
+ДРУГИЕ ЗАПИСИ
+
+На страницах перечисленных ниже звуков Freesound указана CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Имена файлов относятся к каталогу assets/audio. Одно событие может
+включать фрагменты нескольких записей. Условия CC0 относятся к исходным
+записям этого списка. В игре для некоторых голосов волков использованы
+также собачьи рычание и скулёж.
+
+silent windy pine forest.wav by bruno.auzet
+https://freesound.org/people/bruno.auzet/sounds/670307/
+wind.ogg
+
+Wind_pine.wav by sinewave1kHz
+https://freesound.org/people/sinewave1kHz/sounds/202989/
+wind.ogg
+
+The creaking of pine trees in the wind by Walking.With.Microphones
+https://freesound.org/people/Walking.With.Microphones/sounds/798280/
+bough0.wav, bough1.wav, bough2.wav
+
+twig snap.wav by mrjingles
+https://freesound.org/people/mrjingles/sounds/17184/
+chop0.wav, chop1.wav, chop2.wav, chop3.wav, chop4.wav, snap0.wav, snap1.wav, twig.wav
+
+gulps.wav by SGAK
+https://freesound.org/people/SGAK/sounds/87565/
+drink.wav
+
+Dog Growling Snarling Grumbling by qubodup
+https://freesound.org/people/qubodup/sounds/122183/
+bite0.wav, bite1.wav, bite2.wav
+
+Water Dripping (Large Echo) by editor_adp
+https://freesound.org/people/editor_adp/sounds/162116/
+drip0.wav, drip1.wav, drip2.wav
+
+Heavy_Breathing.wav by AbuNijmeh
+https://freesound.org/people/AbuNijmeh/sounds/319103/
+breath0.wav, breath1.wav, breath2.wav, breath3.wav
+
+Sizzling meat 1.wav by Qwirkie
+https://freesound.org/people/Qwirkie/sounds/341938/
+cook.wav
+
+Bow Release (Bow and Arrow) 2 by Ali_6868
+https://freesound.org/people/Ali_6868/sounds/384916/
+bow.wav
+
+footsteps - gravel 01.wav by Anthousai
+https://freesound.org/people/Anthousai/sounds/398778/
+grit0.wav, grit1.wav, grit2.wav, grit3.wav
+
+Winter Winds by UrsaDaBear
+https://freesound.org/people/UrsaDaBear/sounds/400992/
+gust0.wav, gust1.wav
+
+Great Tit.wav by straget
+https://freesound.org/people/straget/sounds/418102/
+bird0.wav, bird1.wav, bird2.wav
+
+Stone hit by CamoMano
+https://freesound.org/people/CamoMano/sounds/431019/
+stone0.wav, stone1.wav, stone2.wav, stone3.wav
+
+A Small Fire Crackling by ExplosiveTamale
+https://freesound.org/people/ExplosiveTamale/sounds/448361/
+lit.wav
+
+Owl Hoot by Breviceps
+https://freesound.org/people/Breviceps/sounds/465697/
+owl0.wav, owl1.wav
+
+move and growl grizzly bear by Nivatius
+https://freesound.org/people/Nivatius/sounds/519596/
+roar1.wav, swipe0.wav, swipe1.wav, swipe2.wav
+
+Hiking Boot Footsteps on Stone by Fission9
+https://freesound.org/people/Fission9/sounds/521590/
+stonefoot0.wav, stonefoot1.wav, stonefoot2.wav, stonefoot3.wav, stonefoot4.wav, stonefoot5.wav
+
+Water-lap-against-rocks-lake.wav by salilnair
+https://freesound.org/people/salilnair/sounds/524688/
+lake.ogg
+
+Match Striking 1 by cookies+policy
+https://freesound.org/people/cookies%2Bpolicy/sounds/556216/
+match.wav
+
+Deer barking.m4a by Spamanator
+https://freesound.org/people/Spamanator/sounds/569926/
+snort0.wav, snort1.wav
+
+S_O_1_Rocks_Falling_04.wav by Tim_Verberne
+https://freesound.org/people/Tim_Verberne/sounds/576103/
+ore.wav, stone0.wav, stone1.wav, stone2.wav, stone3.wav
+
+Belt Buckle.wav by EugeneEverett
+https://freesound.org/people/EugeneEverett/sounds/596478/
+craft.wav, draw.wav
+
+Footsteps on snow (clean) by xkeril
+https://freesound.org/people/xkeril/sounds/611277/
+crunch0.wav, crunch1.wav, crunch2.wav, crunch3.wav, crunch4.wav, crunch5.wav, crunch6.wav, crunch7.wav
+
+Crispy_snow_footsteps-01 by Lumamorph
+https://freesound.org/people/Lumamorph/sounds/615658/
+snow0.wav, snow1.wav, snow2.wav, snow3.wav, snow4.wav
+
+Deer rut - Brame Cerf .wav by L.Finck
+https://freesound.org/people/L.Finck/sounds/653532/
+call0.wav, call1.wav, call2.wav
+
+backpack rustling sounds by breadparticles
+https://freesound.org/people/breadparticles/sounds/657832/
+bag.wav, pickup.wav
+
+Dog Angry Snarling by DaniloSFX
+https://freesound.org/people/DaniloSFX/sounds/672732/
+growl0.wav, growl1.wav, growl2.wav
+
+dog whining.wav by 5ro4
+https://freesound.org/people/5ro4/sounds/701268/
+yelp0.wav, yelp1.wav, yelp2.wav
+
+CHEWING_04_44100 by stevielematt
+https://freesound.org/people/stevielematt/sounds/707808/
+eat.wav
+
+SFX Wood_ext_ chopping_Chopping Log of Wood by Group39
+https://freesound.org/people/Group39/sounds/708494/
+chop0.wav, chop1.wav, chop2.wav, chop3.wav, chop4.wav
+
+Raven Croak or Crow Caw by fudgealtoid
+https://freesound.org/people/fudgealtoid/sounds/716962/
+raven0.wav, raven1.wav, raven2.wav
+
+Axe chopping wood by xkeril
+https://freesound.org/people/xkeril/sounds/753925/
+chop0.wav, chop1.wav, chop2.wav, chop3.wav, chop4.wav
+
+Pickaxe1 by NoisyRedFox
+https://freesound.org/people/NoisyRedFox/sounds/760565/
+stone0.wav
+
+Pickaxe2 by NoisyRedFox
+https://freesound.org/people/NoisyRedFox/sounds/760566/
+stone1.wav
+
+Pickaxe3 by NoisyRedFox
+https://freesound.org/people/NoisyRedFox/sounds/760567/
+stone2.wav
+
+Bear Angry Growl by celldroid
+https://freesound.org/people/celldroid/sounds/763026/
+roar0.wav, roar2.wav
+
+Fall of a small tree (10 m high) by Walking.With.Microphones
+https://freesound.org/people/Walking.With.Microphones/sounds/798276/
+snap1.wav
+
+Picking up a log from a pile - XY by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/801813/
+craft.wav
+
+Throwing a log on a pile of logs by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/801818/
+wood.wav
+
+Stick - Whooshes (Multi-take 3) by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/802470/
+swing0.wav, swing1.wav, swing2.wav, swing3.wav
+
+cave dripping water by mentos987
+https://freesound.org/people/mentos987/sounds/818888/
+hollow.ogg
+
+frozen lake by mentos987
+https://freesound.org/people/mentos987/sounds/818918/
+ice0.wav, ice1.wav, ice2.wav
+
+Dead tree cracking & falling to the ground in forest #1 by ozymandias37
+https://freesound.org/people/ozymandias37/sounds/867699/
+snap0.wav, snap1.wav
+
+Сигналы интерфейса и окончания похода ui.wav и death.wav созданы для предыдущей версии игры.
